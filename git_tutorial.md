@@ -27,7 +27,7 @@ Checking connectivity... done.
 
 ***
 
-ダウンロードしたローカルリポジトリをリモートリポジトリへアップロード（push）
+リモートリポジトリへアップロード（push）
 <pre>
 $ git add README.md
 $ git commit -m "first commit"
