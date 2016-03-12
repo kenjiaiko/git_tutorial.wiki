@@ -6,7 +6,7 @@
 
 gitのバージョンを確認する
 <pre>
-$ **git --version**
+$ git --version
 git version 1.9.5 (Apple Git-50.3)
 </pre>
 
@@ -41,3 +41,59 @@ $ git push -u origin master
 <pre>
 $ git pull origin master
 </pre>
+
+### Step2
+
+***
+
+新しいブランチを作成
+<pre>
+$ git branch test1
+$ git branch
+* master
+  test1
+</pre>
+test1というブランチが作成された
+
+***
+
+ブランチを削除
+<pre>
+$ git branch -d test1
+$ git branch
+* master
+</pre>
+test1というブランチが削除された
+
+***
+
+作業ブランチの変更
+<pre>
+$ git checkout test1
+Switched to branch 'test1'
+$ git branch
+  master
+* test1
+</pre>
+作業ブランチがtest1に変更された
+
+***
+
+test1ブランチをアップロード（push）
+<pre>
+$ echo "change branch" > README.md 
+$ git add README.md 
+$ git commit -m "branch test"
+$ git push -u origin test1
+</pre>
+リモートリポジトリにもtest1ブランチが作成される
+
+***
+
+リモートリポジトリにあるtest1ブランチを削除
+<pre>
+$ git push --delete origin test1
+</pre>
+リモートリポジトリにあるtest1ブランチが削除される
+
+***
