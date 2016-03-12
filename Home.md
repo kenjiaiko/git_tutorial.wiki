@@ -2,7 +2,10 @@ gitのバージョンを確認する
 <pre>
 $ git --version
 git version 1.9.5 (Apple Git-50.3)
-</pre><br>
+</pre>
+
+***
+
 リポジトリをダウンロード（ローカルに作成）
 <pre>
 $ git clone https://github.com/kenjiaiko/git_tutorial
