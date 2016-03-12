@@ -8,15 +8,15 @@ git version 1.9.5 (Apple Git-50.3)
 
 ステータスを設定
 <pre>
-$ **git config --global user.name "kenjiaiko"**
-$ **git config --global user.email kenjiaiko@gmail.com**
+$ git config --global user.name "kenjiaiko"
+$ git config --global user.email kenjiaiko@gmail.com
 </pre>
 
 ***
 
 リモートリポジトリをダウンロード（clone）
 <pre>
-$ **git clone https://github.com/kenjiaiko/git_tutorial**
+$ git clone https://github.com/kenjiaiko/git_tutorial
 Cloning into 'git_tutorial'...
 remote: Counting objects: 9, done.
 remote: Compressing objects: 100% (5/5), done.
@@ -29,12 +29,12 @@ Checking connectivity... done.
 
 ダウンロードしたローカルリポジトリをリモートリポジトリへアップロード（push）
 <pre>
-$ **git add README.md**
-$ **git commit -m "first commit"**
+$ git add README.md
+$ git commit -m "first commit"
 [master (root-commit) f2068b0] first commit
  1 file changed, 1 insertion(+)
  create mode 100644 README.md
-$ **git push -u origin master**
+$ git push -u origin master
 Counting objects: 5, done.
 Delta compression using up to 4 threads.
 Compressing objects: 100% (2/2), done.
