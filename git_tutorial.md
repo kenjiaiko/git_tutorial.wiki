@@ -6,7 +6,7 @@ git version 1.9.5 (Apple Git-50.3)
 
 ***
 
-リポジトリをダウンロード（ローカルに作成）
+リモートリポジトリをダウンロード（clone）
 <pre>
 $ git clone https://github.com/kenjiaiko/git_tutorial
 Cloning into 'git_tutorial'...
