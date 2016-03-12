@@ -43,6 +43,9 @@ $ git pull origin master
 </pre>
 
 ### Step2
+ブランチの使い方（開発モデル）
+日本語訳：http://keijinsonyaban.blogspot.jp/2010/10/successful-git-branching-model.html
+原文：http://nvie.com/posts/a-successful-git-branching-model/
 
 ***
 
