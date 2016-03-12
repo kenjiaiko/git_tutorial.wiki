@@ -6,6 +6,14 @@ git version 1.9.5 (Apple Git-50.3)
 
 ***
 
+ステータスを設定
+<pre>
+$ git config --global user.name "kenjiaiko"
+$ git config --global user.email kenjiaiko@gmail.com
+</pre>
+
+***
+
 リモートリポジトリをダウンロード（clone）
 <pre>
 $ git clone https://github.com/kenjiaiko/git_tutorial
@@ -19,26 +27,7 @@ Checking connectivity... done.
 
 ***
 
-ステータスを設定
-<pre>
-$ git config --global user.name "kenjiaiko"
-$ git config --global user.email kenjiaiko@gmail.com
-</pre>
-
-***
-
-ローカルリポジトリを作成
-<pre>
-$ mkdir tutorial
-$ cd tutorial
-$ echo "git_tutorial test" > README.md
-$ git init
-Initialized empty Git repository in /Users/kenji/git/tutorial/.git/
-</pre>
-
-***
-
-ローカルリポジトリをリモートリポジトリへアップロード（push）
+ダウンロードしたローカルリポジトリをリモートリポジトリへアップロード（push）
 <pre>
 $ git add README.md
 $ git commit -m "first commit"
